@@ -1,4 +1,5 @@
 # Cifra — Encriptador de texto
+<img width="1796" height="901" alt="image" src="https://github.com/user-attachments/assets/4c9cf162-ea68-408a-ba10-d9afce044aa6" />
 
 Aplicación web para encriptar, codificar y transformar texto con distintos cifrados. Todo se procesa en el navegador, sin servidores.
 
