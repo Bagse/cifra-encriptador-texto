@@ -1,6 +1,5 @@
 import { CipherDial } from './components/CipherDial';
 import { CipherInfo } from './components/CipherInfo';
-import { Mascot } from './components/Mascot';
 import { EncryptorForm } from './components/EncryptorForm';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
@@ -43,7 +42,6 @@ function AppShell() {
           </div>
           <div className="relative hidden items-center justify-center lg:flex">
             <CipherDial className="absolute h-86 w-86 text-primary/10" />
-            <Mascot variant="empty" className="relative w-[22rem] max-w-full -rotate-1" />
           </div>
         </section>
 

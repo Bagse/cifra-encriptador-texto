@@ -304,7 +304,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 5%;
+    aspect-ratio: 16 / 10;
+    padding: 3%;
     border: 1px solid var(--mascot-badge-edge);
     border-radius: 46% 54% 48% 52% / 52% 48% 54% 46%;
     background-color: var(--mascot-badge);
@@ -325,7 +326,9 @@
   .mascot__image {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
     mix-blend-mode: darken;
     user-select: none;
     -webkit-user-drag: none;
